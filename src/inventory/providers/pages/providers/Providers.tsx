@@ -78,7 +78,6 @@ export const Providers = () => {
   const netProfit = sales?.data?.stats?.netProfit ?? 0;
   const status = sales?.data?.stats?.status ?? '';
   
-
    const filtered = providersList.filter((p) =>
      p.name.toLowerCase().includes(searchTerm.toLowerCase())
   );

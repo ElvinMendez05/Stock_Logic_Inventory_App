@@ -71,7 +71,6 @@ export const generateInvoicePDF = (sale: Sale) => {
     { align: "right" }
   );
 
-  // ✅ TABLA (UN SOLO PRODUCTO)
   const tableData = [
     [
       "1",
@@ -141,7 +140,6 @@ export const generateInvoicePDF = (sale: Sale) => {
     { align: "right" }
   );
 
-  // ✅ ESTADO (BOOLEAN FIX)
   const statusText = sale.isCompleted ? "COMPLETADA" : "PENDIENTE";
   const statusColor = sale.isCompleted
     ? [34, 197, 94]
